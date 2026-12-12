@@ -16,6 +16,10 @@
 - 📫 Reach me at artyomyeprikyan@outlook.com  
 - “The best way to find out if you can trust somebody is to trust them.” — E. Hemingway
 
+<h3 align="left">What I'm building now</h3>
+
+- Open source: **CubeSet**
+
 <h3 align="left">Connect with me:</h3>
 <p align="left">
   <a href="https://www.linkedin.com/in/artyom-yeprikyan/" target="_blank">
