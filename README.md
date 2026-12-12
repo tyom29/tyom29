@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">Hi 👋, I'm Artyom Yeprikyan</h1>
-<h3 align="center">Software Development Engineer, MCP</h3>
+<h3 align="center">Chief Technology Officer</h3>
 
 <img align="right" alt="Coding" width="360" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" />
 
@@ -11,10 +11,10 @@
   <img src="https://komarev.com/ghpvc/?username=tyom29&label=Profile%20views&color=0e75b6&style=flat" alt="artyom" />
 </p>
 
-- 🧑‍💻 Software Development Engineer at [MATRIX AUDIO VISUAL DESIGNS Inc.](https://matrixav.com/) 
-- 💬 Ask me about Software Development  
+- 🧑‍💻 Chief Technology Officer @ [MATRIX AUDIO VISUAL DESIGNS Inc.](https://matrixav.com/) 
+- 💬 Ask me about Hardware, Software Development & AI  
 - 📫 Reach me at artyomyeprikyan@outlook.com  
-- 🎮 Gamer at night, coder by day — ultra-wide monitor is my cockpit.
+- “The best way to find out if you can trust somebody is to trust them.” — E. Hemingway
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
@@ -188,9 +188,52 @@
     </td>
     <td align="center" width="96">
       <a href="#">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c0/WebStorm_Icon.svg" width="48" height="48" alt="WebStorm" />
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Visual_Studio_Code_1.35_icon.svg" width="48" height="48" alt="VS Code" />
       </a>
       <br>VS Code
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="96">
+      <a href="#">
+        <img src="https://cdn.simpleicons.org/python/3776AB" width="48" height="48" alt="Python" />
+      </a>
+      <br>Python
+    </td>
+    <td align="center" width="96">
+      <a href="#">
+        <img src="https://cdn.simpleicons.org/cplusplus/00599C" width="48" height="48" alt="C++" />
+      </a>
+      <br>C++
+    </td>
+    <td align="center" width="96">
+      <a href="#">
+        <img src="https://cdn.simpleicons.org/kotlin/7F52FF" width="48" height="48" alt="Kotlin" />
+      </a>
+      <br>Kotlin
+    </td>
+    <td align="center" width="96">
+      <a href="#">
+        <img src="https://cdn.simpleicons.org/android/3DDC84" width="48" height="48" alt="Android" />
+      </a>
+      <br>Android
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="96">
+      <a href="https://cursor.com" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/cursor/FFFFFF" />
+          <img src="https://cdn.simpleicons.org/cursor/000000" width="48" height="48" alt="Cursor" />
+        </picture>
+      </a>
+      <br>Cursor
+    </td>
+    <td align="center" width="96">
+      <a href="https://claude.ai" target="_blank">
+        <img src="https://cdn.simpleicons.org/claude/D97757" width="48" height="48" alt="Claude" />
+      </a>
+      <br>Claude
     </td>
   </tr>
 </table>
