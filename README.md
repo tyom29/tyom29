@@ -206,10 +206,6 @@
   <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs?username=tyom29&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide_border=true" alt="tyom29's top langs"/>
 </p>
 
-<h3 align="center">🎖 GitHub Trophies</h3>
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=tyom29&theme=onedark&no-frame=true&column=7" alt="tyom29's trophy stats" />
-</p>
 
 <h3 align="center">💬 Dev Quote</h3>
 <p align="center">
